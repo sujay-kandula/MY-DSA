@@ -6,7 +6,5 @@ class Solution(object):
         """
         count1=0
         for i in range(len(nums)):
-            num=len(str(nums[i]))
-            if num%2==0:
-                count1+=1
+            if len(str(nums[i]))%2==0:count1+=1
         return count1
