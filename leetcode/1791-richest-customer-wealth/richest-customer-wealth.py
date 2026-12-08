@@ -7,6 +7,5 @@ class Solution(object):
         max1=0
         for i in range(len(accounts)):
             temp=sum(accounts[i])
-            if temp>max1:
-                max1=temp
+            max1=max(temp,max1)
         return max1
