@@ -4,7 +4,7 @@ class Solution(object):
         :type nums: List[int]
         :rtype: List[int]
         """
-        news=[]
+        news=[0]*len(nums)
         for i in range(len(nums)):
-            news.append(nums[nums[i]])
+            news[i]=nums[nums[i]]
         return news
