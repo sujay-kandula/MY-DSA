@@ -4,8 +4,7 @@ class Solution(object):
         :type nums: List[int]
         :rtype: int
         """
-        s=set(nums)
-        l=list(s)
+        l=list(set(nums))
         l.sort(reverse=True)
         if len(l)>=3:
             return l[2]
